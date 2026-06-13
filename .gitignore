@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.hypothesis/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Outputs (never commit mapping runs)
+results/
+*.xlsx
+*.xls
+*.pdf
+
+# Client control matrices — keep local only
+client_*
+*_rcm.csv
+*_rcm.xlsx
+*_rcm.xls
+*rcm*.csv
+*rcm*.xlsx
+
+# Secrets
+.env
+.env.*
+*.env
+
+# Model cache
+.cache/
+
+# Large downloaded framework catalogs (auto-fetched on first `crosswalk map`)
+data/scf/scf_*.json
+data/oscal/nist_sp800_53_rev5_catalog.json

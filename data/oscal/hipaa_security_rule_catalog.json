@@ -1,0 +1,2348 @@
+{
+  "catalog": {
+    "uuid": "crosswalk-hipaa",
+    "metadata": {
+      "title": "HIPAA Security Rule",
+      "version": "2013",
+      "oscal-version": "1.1.2"
+    },
+    "groups": [
+      {
+        "id": "hipaa",
+        "title": "HIPAA Security Rule",
+        "controls": [
+          {
+            "id": "164.302",
+            "title": "164.302",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.304",
+            "title": "164.304",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to standardize technology and process terminology to reduce confusion amongst groups and departments. "
+              }
+            ]
+          },
+          {
+            "id": "164.306",
+            "title": "164.306",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.306(a)",
+            "title": "164.306(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.306(b)",
+            "title": "164.306(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.306(c)",
+            "title": "164.306(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.306(d)",
+            "title": "164.306(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.306(e)",
+            "title": "164.306(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308",
+            "title": "164.308",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)",
+            "title": "164.308(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(1)(i)",
+            "title": "164.308(a)(1)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(1)(ii)(A)",
+            "title": "164.308(a)(1)(ii)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to conduct recurring assessments of risk that includes the likelihood and magnitude of harm, from unauthorized access, use, disclosure, disruption, modification or destruction of the "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(1)(ii)(B)",
+            "title": "164.308(a)(1)(ii)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to conduct recurring assessments of risk that includes the likelihood and magnitude of harm, from unauthorized access, use, disclosure, disruption, modification or destruction of the "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(1)(ii)(C)",
+            "title": "164.308(a)(1)(ii)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to sanction personnel failing to comply with established security policies, standards and procedures. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(1)(ii)(D)",
+            "title": "164.308(a)(1)(ii)(D)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to conduct recurring assessments of risk that includes the likelihood and magnitude of harm, from unauthorized access, use, disclosure, disruption, modification or destruction of the "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(2)",
+            "title": "164.308(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to assign a qualified individual with the mission and resources to centrally-manage, coordinate, develop, implement and maintain an enterprise-wide cybersecurity and privacy program. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(3)(i)",
+            "title": "164.308(a)(3)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to enforce a Role-Based Access Control (RBAC) policy over users and resources that applies need-to-know and fine-grained access control for sensitive data access."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(3)(ii)(A)",
+            "title": "164.308(a)(3)(ii)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize a formal user registration and de-registration process that governs the assignment of access rights. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(3)(ii)(B)",
+            "title": "164.308(a)(3)(ii)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize a formal user registration and de-registration process that governs the assignment of access rights. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(3)(ii)(C)",
+            "title": "164.308(a)(3)(ii)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to revoke user access rights in a timely manner, upon termination of employment or contract."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(4)(i)",
+            "title": "164.308(a)(4)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of identification and access management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(4)(ii)(A)",
+            "title": "164.308(a)(4)(ii)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of identification and access management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(4)(ii)(B)",
+            "title": "164.308(a)(4)(ii)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of identification and access management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(4)(ii)(C)",
+            "title": "164.308(a)(4)(ii)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of identification and access management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(5)",
+            "title": "164.308(a)(5)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of security workforce development and awareness controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(5)(i)",
+            "title": "164.308(a)(5)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of security workforce development and awareness controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(5)(ii)(A)",
+            "title": "164.308(a)(5)(ii)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of security workforce development and awareness controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(5)(ii)(B)",
+            "title": "164.308(a)(5)(ii)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of security workforce development and awareness controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(5)(ii)(C)",
+            "title": "164.308(a)(5)(ii)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of security workforce development and awareness controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(5)(ii)(D)",
+            "title": "164.308(a)(5)(ii)(D)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of security workforce development and awareness controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(6)",
+            "title": "164.308(a)(6)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement and govern processes and documentation to facilitate an organization-wide response capability for security and privacy-related incidents."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(6)(i)",
+            "title": "164.308(a)(6)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement and govern processes and documentation to facilitate an organization-wide response capability for security and privacy-related incidents."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(6)(ii)",
+            "title": "164.308(a)(6)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement and govern processes and documentation to facilitate an organization-wide response capability for security and privacy-related incidents."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(7)(ii)(A)",
+            "title": "164.308(a)(7)(ii)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to create recurring backups of data, software and/or system images, as well as verify the integrity of these backups, to ensure the availability of the data to satisfying Recovery Tim"
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(7)(ii)(B)",
+            "title": "164.308(a)(7)(ii)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of contingency planning controls to help ensure resilient assets and services."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(7)(ii)(C)",
+            "title": "164.308(a)(7)(ii)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of contingency planning controls to help ensure resilient assets and services."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(7)(ii)(D)",
+            "title": "164.308(a)(7)(ii)(D)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to incorporate simulated events into contingency training to facilitate effective response by personnel in crisis situations."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(7)(ii)(E)",
+            "title": "164.308(a)(7)(ii)(E)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify and document the critical systems, applications and services that support essential missions and business functions."
+              }
+            ]
+          },
+          {
+            "id": "164.308(a)(8)",
+            "title": "164.308(a)(8)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide a security & privacy controls oversight function that reports to the organization's executive leadership."
+              }
+            ]
+          },
+          {
+            "id": "164.308(b)",
+            "title": "164.308(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of third-party management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(b)(1)",
+            "title": "164.308(b)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of third-party management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(b)(2)",
+            "title": "164.308(b)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of third-party management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.308(b)(3)",
+            "title": "164.308(b)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to protect sensitive / regulated data that is collected, developed, received, transmitted, used or stored in support of the performance of a contract. "
+              }
+            ]
+          },
+          {
+            "id": "164.310",
+            "title": "164.310",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the operation of physical and environmental protection controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(a)",
+            "title": "164.310(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the operation of physical and environmental protection controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(a)(1)",
+            "title": "164.310(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the operation of physical and environmental protection controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(a)(2)(i)",
+            "title": "164.310(a)(2)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish an alternate storage site that includes both the assets and necessary agreements to permit the storage and recovery of system backup information. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(a)(2)(ii)",
+            "title": "164.310(a)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the operation of physical and environmental protection controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(a)(2)(iii)",
+            "title": "164.310(a)(2)(iii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Physical access control mechanisms exist to maintain a current list of personnel with authorized access to organizational facilities (except for those areas within the facility officially designated a"
+              }
+            ]
+          },
+          {
+            "id": "164.310(a)(2)iv)",
+            "title": "164.310(a)(2)iv)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to develop, disseminate, review & update procedures to facilitate the implementation of maintenance controls across the enterprise."
+              }
+            ]
+          },
+          {
+            "id": "164.310(b)",
+            "title": "164.310(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of contingency planning controls to help ensure resilient assets and services."
+              }
+            ]
+          },
+          {
+            "id": "164.310(c)",
+            "title": "164.310(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of endpoint security controls."
+              }
+            ]
+          },
+          {
+            "id": "164.310(d)(1)",
+            "title": "164.310(d)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to authorize, control and track technology assets entering and exiting organizational facilities. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(d)(2)",
+            "title": "164.310(d)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to authorize, control and track technology assets entering and exiting organizational facilities. "
+              }
+            ]
+          },
+          {
+            "id": "164.310(d)(2)(i)",
+            "title": "164.310(d)(2)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to securely dispose of, destroy or repurpose system components using organization-defined techniques and methods to prevent information being recovered from these components."
+              }
+            ]
+          },
+          {
+            "id": "164.310(d)(2)(ii)",
+            "title": "164.310(d)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to securely dispose of, destroy or repurpose system components using organization-defined techniques and methods to prevent information being recovered from these components."
+              }
+            ]
+          },
+          {
+            "id": "164.310(d)(2)(iii)",
+            "title": "164.310(d)(2)(iii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to perform inventories of technology assets that:"
+              }
+            ]
+          },
+          {
+            "id": "164.310(d)(2)(iv)",
+            "title": "164.310(d)(2)(iv)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to create recurring backups of data, software and/or system images, as well as verify the integrity of these backups, to ensure the availability of the data to satisfying Recovery Tim"
+              }
+            ]
+          },
+          {
+            "id": "164.312",
+            "title": "164.312",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.312(a)",
+            "title": "164.312(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of identification and access management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.312(a)(1)",
+            "title": "164.312(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of identification and access management controls."
+              }
+            ]
+          },
+          {
+            "id": "164.312(a)(2)(i)",
+            "title": "164.312(a)(2)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to uniquely identify and centrally Authenticate, Authorize and Audit (AAA) organizational users and processes acting on behalf of organizational users. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(a)(2)(ii)",
+            "title": "164.312(a)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to proactively govern account management of individual, group, system, service, application, guest and temporary accounts."
+              }
+            ]
+          },
+          {
+            "id": "164.312(a)(2)(iii)",
+            "title": "164.312(a)(2)(iii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to enforce a limit for consecutive invalid login attempts by a user during an organization-defined time period and automatically locks the account when the maximum number of unsuccess"
+              }
+            ]
+          },
+          {
+            "id": "164.312(a)(2)(iv)",
+            "title": "164.312(a)(2)(iv)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cryptographic protections controls using known public standards and trusted cryptographic technologies."
+              }
+            ]
+          },
+          {
+            "id": "164.312(b)",
+            "title": "164.312(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of enterprise-wide monitoring controls."
+              }
+            ]
+          },
+          {
+            "id": "164.312(c)",
+            "title": "164.312(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize a File Integrity Monitor (FIM), or similar change-detection technology, on critical assets to generate alerts for unauthorized modifications. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(c)(1)",
+            "title": "164.312(c)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize a File Integrity Monitor (FIM), or similar change-detection technology, on critical assets to generate alerts for unauthorized modifications. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(c)(2)",
+            "title": "164.312(c)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize a File Integrity Monitor (FIM), or similar change-detection technology, on critical assets to generate alerts for unauthorized modifications. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(d)",
+            "title": "164.312(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to verify the identity of a user before modifying any permissions or authentication factor."
+              }
+            ]
+          },
+          {
+            "id": "164.312(e)",
+            "title": "164.312(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cryptographic mechanisms exist to protect the confidentiality of data being transmitted. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(e)(1)",
+            "title": "164.312(e)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cryptographic mechanisms exist to protect the confidentiality of data being transmitted. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(e)(2)(i)",
+            "title": "164.312(e)(2)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cryptographic mechanisms exist to protect the integrity of data being transmitted. "
+              }
+            ]
+          },
+          {
+            "id": "164.312(e)(2)(ii)",
+            "title": "164.312(e)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Cryptographic mechanisms exist to protect the confidentiality of data being transmitted. "
+              }
+            ]
+          },
+          {
+            "id": "164.314",
+            "title": "164.314",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)",
+            "title": "164.314(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(1)",
+            "title": "164.314(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(2)",
+            "title": "164.314(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(2)(i)(A)",
+            "title": "164.314(a)(2)(i)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(2)(i)(B)",
+            "title": "164.314(a)(2)(i)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(2)(i)(C)",
+            "title": "164.314(a)(2)(i)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(2)(ii)",
+            "title": "164.314(a)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(a)(2)(iii)",
+            "title": "164.314(a)(2)(iii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify, regularly review and document third-party confidentiality, Non-Disclosure Agreements (NDAs) and other contracts that reflect the organization\u2019s needs to protect systems a"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)",
+            "title": "164.314(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)(1)",
+            "title": "164.314(b)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)(2)",
+            "title": "164.314(b)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)(2)(i)",
+            "title": "164.314(b)(2)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)(2)(ii)",
+            "title": "164.314(b)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)(2)(iii)",
+            "title": "164.314(b)(2)(iii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.314(b)(2)(iv)",
+            "title": "164.314(b)(2)(iv)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.316",
+            "title": "164.316",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.316(a)",
+            "title": "164.316(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)",
+            "title": "164.316(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(1)",
+            "title": "164.316(b)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(1)(i)",
+            "title": "164.316(b)(1)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(1)(ii)",
+            "title": "164.316(b)(1)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(2)",
+            "title": "164.316(b)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to retain media and data in accordance with applicable statutory, regulatory and contractual obligations. "
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(2)(i)",
+            "title": "164.316(b)(2)(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to retain media and data in accordance with applicable statutory, regulatory and contractual obligations. "
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(2)(ii)",
+            "title": "164.316(b)(2)(ii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.316(b)(2)(iii)",
+            "title": "164.316(b)(2)(iii)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to review the cybersecurity and privacy program, including policies, standards and procedures, at planned intervals or if significant changes occur to ensure their continuing suitabil"
+              }
+            ]
+          },
+          {
+            "id": "164.318",
+            "title": "164.318",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.318(a)",
+            "title": "164.318(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.318(a)(1)",
+            "title": "164.318(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.318(a)(2)",
+            "title": "164.318(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.318(b)",
+            "title": "164.318(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.318(c)",
+            "title": "164.318(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.404",
+            "title": "164.404",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(a)",
+            "title": "164.404(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(a)(1)",
+            "title": "164.404(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(a)(2)",
+            "title": "164.404(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(b)",
+            "title": "164.404(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)",
+            "title": "164.404(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(1)",
+            "title": "164.404(c)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(1)(A)",
+            "title": "164.404(c)(1)(A)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(1)(B)",
+            "title": "164.404(c)(1)(B)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(1)(C)",
+            "title": "164.404(c)(1)(C)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(1)(D)",
+            "title": "164.404(c)(1)(D)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(1)(E)",
+            "title": "164.404(c)(1)(E)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(c)(2)",
+            "title": "164.404(c)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(d)",
+            "title": "164.404(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(d)(1)",
+            "title": "164.404(d)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(d)(2)",
+            "title": "164.404(d)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.404(d)(3)",
+            "title": "164.404(d)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.406",
+            "title": "164.406",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.406(a)",
+            "title": "164.406(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.406(b)",
+            "title": "164.406(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.406(c)",
+            "title": "164.406(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.408",
+            "title": "164.408",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.408(a)",
+            "title": "164.408(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.408(b)",
+            "title": "164.408(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.408(c)",
+            "title": "164.408(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.410",
+            "title": "164.410",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.410(a)",
+            "title": "164.410(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.410(b)",
+            "title": "164.410(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.410(c)",
+            "title": "164.410(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.412",
+            "title": "164.412",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.412(a)",
+            "title": "164.412(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.412(b)",
+            "title": "164.412(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.414",
+            "title": "164.414",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.414(a)",
+            "title": "164.414(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.414(b)",
+            "title": "164.414(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to timely-report incidents to applicable:"
+              }
+            ]
+          },
+          {
+            "id": "164.500",
+            "title": "164.500",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation and operation of privacy controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.502",
+            "title": "164.502",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation and operation of privacy controls. "
+              }
+            ]
+          },
+          {
+            "id": "164.502(a)",
+            "title": "164.502(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(a)(1)",
+            "title": "164.502(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(a)(2)",
+            "title": "164.502(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(a)(3)",
+            "title": "164.502(a)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(a)(4)",
+            "title": "164.502(a)(4)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(a)(5)",
+            "title": "164.502(a)(5)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(b)",
+            "title": "164.502(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(b)(1)",
+            "title": "164.502(b)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(b)(2)",
+            "title": "164.502(b)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(c)",
+            "title": "164.502(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(d)",
+            "title": "164.502(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(d)(1)",
+            "title": "164.502(d)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(d)(2)",
+            "title": "164.502(d)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(e)",
+            "title": "164.502(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(e)(1)",
+            "title": "164.502(e)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(e)(2)",
+            "title": "164.502(e)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(f)",
+            "title": "164.502(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(g)",
+            "title": "164.502(g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(g)(1)",
+            "title": "164.502(g)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(g)(2)",
+            "title": "164.502(g)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(g)(3)",
+            "title": "164.502(g)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(g)(4)",
+            "title": "164.502(g)(4)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(g)(5)",
+            "title": "164.502(g)(5)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(h)",
+            "title": "164.502(h)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(i)",
+            "title": "164.502(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.502(j)",
+            "title": "164.502(j)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.504",
+            "title": "164.504",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.506",
+            "title": "164.506",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.508",
+            "title": "164.508",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.510",
+            "title": "164.510",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.512",
+            "title": "164.512",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.514",
+            "title": "164.514",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to: "
+              }
+            ]
+          },
+          {
+            "id": "164.520",
+            "title": "164.520",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(a)",
+            "title": "164.520(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(a)(1)",
+            "title": "164.520(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(a)(2)",
+            "title": "164.520(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(a)(3)",
+            "title": "164.520(a)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(b)",
+            "title": "164.520(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(c)",
+            "title": "164.520(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(d)",
+            "title": "164.520(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.520(e)",
+            "title": "164.520(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to:"
+              }
+            ]
+          },
+          {
+            "id": "164.522",
+            "title": "164.522",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.522(a)",
+            "title": "164.522(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.522(a)(1)",
+            "title": "164.522(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.522(a)(2)",
+            "title": "164.522(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.522(a)(3)",
+            "title": "164.522(a)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.524",
+            "title": "164.524",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.524(a)",
+            "title": "164.524(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.524(b)",
+            "title": "164.524(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.524(c)",
+            "title": "164.524(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.524(d)",
+            "title": "164.524(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.524(e)",
+            "title": "164.524(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide individuals the ability to access their Personal Data (PD) maintained in organizational systems of records."
+              }
+            ]
+          },
+          {
+            "id": "164.526",
+            "title": "164.526",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.526(a)",
+            "title": "164.526(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.526(b)",
+            "title": "164.526(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.526(c)",
+            "title": "164.526(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.526(d)",
+            "title": "164.526(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.526(e)",
+            "title": "164.526(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.526(f)",
+            "title": "164.526(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to utilize technical controls to correct Personal Data (PD) that is inaccurate or outdated, incorrectly determined regarding impact, or incorrectly de-identified."
+              }
+            ]
+          },
+          {
+            "id": "164.528",
+            "title": "164.528",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to develop and maintain an accounting of disclosures of Personal Data (PD) held by the organization and make the accounting of disclosures available to the person named in the record,"
+              }
+            ]
+          },
+          {
+            "id": "164.528(a)",
+            "title": "164.528(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to develop and maintain an accounting of disclosures of Personal Data (PD) held by the organization and make the accounting of disclosures available to the person named in the record,"
+              }
+            ]
+          },
+          {
+            "id": "164.528(b)",
+            "title": "164.528(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to develop and maintain an accounting of disclosures of Personal Data (PD) held by the organization and make the accounting of disclosures available to the person named in the record,"
+              }
+            ]
+          },
+          {
+            "id": "164.528(c)",
+            "title": "164.528(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to develop and maintain an accounting of disclosures of Personal Data (PD) held by the organization and make the accounting of disclosures available to the person named in the record,"
+              }
+            ]
+          },
+          {
+            "id": "164.528(d)",
+            "title": "164.528(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to develop and maintain an accounting of disclosures of Personal Data (PD) held by the organization and make the accounting of disclosures available to the person named in the record,"
+              }
+            ]
+          },
+          {
+            "id": "164.530",
+            "title": "164.530",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to appoints a Chief Privacy Officer (CPO) or similar role, with the authority, mission, accountability and resources to coordinate, develop and implement, applicable privacy requireme"
+              }
+            ]
+          },
+          {
+            "id": "164.530(a)",
+            "title": "164.530(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to appoints a Chief Privacy Officer (CPO) or similar role, with the authority, mission, accountability and resources to coordinate, develop and implement, applicable privacy requireme"
+              }
+            ]
+          },
+          {
+            "id": "164.530(a)(1)",
+            "title": "164.530(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to appoints a Chief Privacy Officer (CPO) or similar role, with the authority, mission, accountability and resources to coordinate, develop and implement, applicable privacy requireme"
+              }
+            ]
+          },
+          {
+            "id": "164.530(a)(2)",
+            "title": "164.530(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to appoints a Chief Privacy Officer (CPO) or similar role, with the authority, mission, accountability and resources to coordinate, develop and implement, applicable privacy requireme"
+              }
+            ]
+          },
+          {
+            "id": "164.530(b)",
+            "title": "164.530(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide role-based security-related training: "
+              }
+            ]
+          },
+          {
+            "id": "164.530(b)(1)",
+            "title": "164.530(b)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide role-based security-related training: "
+              }
+            ]
+          },
+          {
+            "id": "164.530(b)(2)",
+            "title": "164.530(b)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide role-based security-related training: "
+              }
+            ]
+          },
+          {
+            "id": "164.530(c)",
+            "title": "164.530(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.530(c)(1)",
+            "title": "164.530(c)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.530(c)(2)",
+            "title": "164.530(c)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of industry-recognized security and privacy practices in the specification, design, development, implementation and modification of systems and servic"
+              }
+            ]
+          },
+          {
+            "id": "164.530(d)",
+            "title": "164.530(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement a process for receiving and responding to complaints, concerns or questions from individuals about the organizational privacy practices."
+              }
+            ]
+          },
+          {
+            "id": "164.530(d)(1)",
+            "title": "164.530(d)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement a process for receiving and responding to complaints, concerns or questions from individuals about the organizational privacy practices."
+              }
+            ]
+          },
+          {
+            "id": "164.530(d)(2)",
+            "title": "164.530(d)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement a process for receiving and responding to complaints, concerns or questions from individuals about the organizational privacy practices."
+              }
+            ]
+          },
+          {
+            "id": "164.530(e)",
+            "title": "164.530(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to sanction personnel failing to comply with established security policies, standards and procedures. "
+              }
+            ]
+          },
+          {
+            "id": "164.530(e)(1)",
+            "title": "164.530(e)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to sanction personnel failing to comply with established security policies, standards and procedures. "
+              }
+            ]
+          },
+          {
+            "id": "164.530(e)(2)",
+            "title": "164.530(e)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to sanction personnel failing to comply with established security policies, standards and procedures. "
+              }
+            ]
+          },
+          {
+            "id": "164.530(i)",
+            "title": "164.530(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.530(i)(1)",
+            "title": "164.530(i)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.530(i)(2)",
+            "title": "164.530(i)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.530(i)(3)",
+            "title": "164.530(i)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.530(j)",
+            "title": "164.530(j)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "164.530(j)(1)",
+            "title": "164.530(j)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "164.534",
+            "title": "164.534",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.534(a)",
+            "title": "164.534(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.534(b)",
+            "title": "164.534(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "164.534(c)",
+            "title": "164.534(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

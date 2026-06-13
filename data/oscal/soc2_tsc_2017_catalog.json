@@ -1,0 +1,642 @@
+{
+  "catalog": {
+    "uuid": "crosswalk-soc2-tsc-2017",
+    "metadata": {
+      "title": "SOC 2 Trust Services Criteria",
+      "version": "2017",
+      "oscal-version": "1.1.2"
+    },
+    "groups": [
+      {
+        "id": "a1",
+        "title": "A1",
+        "controls": [
+          {
+            "id": "A1.1",
+            "title": "Capacity and Performance Monitoring",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity maintains, monitors, and evaluates current processing capacity and use of system components to manage capacity demand and to enable the implementation of additional capacity to help meet its objectives."
+              }
+            ]
+          },
+          {
+            "id": "A1.2",
+            "title": "Environmental Protections",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity authorizes, designs, develops, implements, operates, approves, maintains, and monitors environmental protections, software, data backup processes, and recovery infrastructure to meet its objectives."
+              }
+            ]
+          },
+          {
+            "id": "A1.3",
+            "title": "Recovery Plan Testing",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity tests recovery plan procedures supporting system recovery to meet its objectives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "title": "C1",
+        "controls": [
+          {
+            "id": "C1.1",
+            "title": "Confidential Information Identification",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity identifies and maintains confidential information to meet the entity's objectives related to confidentiality."
+              }
+            ]
+          },
+          {
+            "id": "C1.2",
+            "title": "Confidential Information Disposal",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity disposes of confidential information to meet the entity's objectives related to confidentiality."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc1",
+        "title": "CC1",
+        "controls": [
+          {
+            "id": "CC1.1",
+            "title": "Demonstrates Commitment to Integrity and Ethics",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity demonstrates a commitment to integrity and ethical values."
+              }
+            ]
+          },
+          {
+            "id": "CC1.2",
+            "title": "Board Independence and Oversight",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The board of directors demonstrates independence from management and exercises oversight of the development and performance of internal control."
+              }
+            ]
+          },
+          {
+            "id": "CC1.3",
+            "title": "Management Structure and Authority",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Management establishes, with board oversight, structures, reporting lines, and appropriate authorities and responsibilities in the pursuit of objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC1.4",
+            "title": "Commitment to Competence",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity demonstrates a commitment to attract, develop, and retain competent individuals in alignment with objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC1.5",
+            "title": "Accountability for Internal Control",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity holds individuals accountable for their internal control responsibilities in the pursuit of objectives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc2",
+        "title": "CC2",
+        "controls": [
+          {
+            "id": "CC2.1",
+            "title": "Quality Information for Internal Control",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity obtains or generates and uses relevant, quality information to support the functioning of internal control."
+              }
+            ]
+          },
+          {
+            "id": "CC2.2",
+            "title": "Internal Communication of Control Information",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity internally communicates information, including objectives and responsibilities for internal control, necessary to support the functioning of internal control."
+              }
+            ]
+          },
+          {
+            "id": "CC2.3",
+            "title": "External Communication",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity communicates with external parties regarding matters affecting the functioning of internal control."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc3",
+        "title": "CC3",
+        "controls": [
+          {
+            "id": "CC3.1",
+            "title": "Specifies Suitable Objectives",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity specifies objectives with sufficient clarity to enable the identification and assessment of risks relating to objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC3.2",
+            "title": "Identifies and Analyzes Risk",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity identifies risks to the achievement of its objectives across the entity and analyzes risks as a basis for determining how the risks should be managed."
+              }
+            ]
+          },
+          {
+            "id": "CC3.3",
+            "title": "Considers Fraud in Risk Assessment",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity considers the potential for fraud in assessing risks to the achievement of objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC3.4",
+            "title": "Identifies and Assesses Changes",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity identifies and assesses changes that could significantly impact the system of internal control."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc4",
+        "title": "CC4",
+        "controls": [
+          {
+            "id": "CC4.1",
+            "title": "Ongoing and Separate Evaluations",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity selects, develops, and performs ongoing and/or separate evaluations to ascertain whether the components of internal control are present and functioning."
+              }
+            ]
+          },
+          {
+            "id": "CC4.2",
+            "title": "Evaluates and Communicates Deficiencies",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity evaluates and communicates internal control deficiencies in a timely manner to those parties responsible for taking corrective action."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc5",
+        "title": "CC5",
+        "controls": [
+          {
+            "id": "CC5.1",
+            "title": "Selects and Develops Control Activities",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity selects and develops control activities that contribute to the mitigation of risks to the achievement of objectives to acceptable levels."
+              }
+            ]
+          },
+          {
+            "id": "CC5.2",
+            "title": "Technology General Controls",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity also selects and develops general control activities over technology to support the achievement of objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC5.3",
+            "title": "Deploys Control Activities",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity deploys control activities through policies that establish what is expected and procedures that put policies into action."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc6",
+        "title": "CC6",
+        "controls": [
+          {
+            "id": "CC6.1",
+            "title": "Logical and Physical Access Controls",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements logical access security software, infrastructure, and architectures over protected information assets to protect them from security events to meet the entity's objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC6.2",
+            "title": "User Registration and Authorization",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Prior to issuing system credentials and granting system access, the entity registers and authorizes new internal and external users whose access is administered by the entity."
+              }
+            ]
+          },
+          {
+            "id": "CC6.3",
+            "title": "Role-Based Access",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity authorizes, modifies, or removes access to data, software, functions, and other protected information assets based on roles, responsibilities, or the system design and changes."
+              }
+            ]
+          },
+          {
+            "id": "CC6.4",
+            "title": "Physical Access Restrictions",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity restricts physical access to facilities and protected information assets to authorized personnel to meet the entity's objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC6.5",
+            "title": "Logical Access Removal",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity discontinues logical and physical protections over physical assets only after the ability to read or recover data and software from those assets has been diminished."
+              }
+            ]
+          },
+          {
+            "id": "CC6.6",
+            "title": "External Threat Protection",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements logical access security measures to protect against threats from sources outside its system boundaries."
+              }
+            ]
+          },
+          {
+            "id": "CC6.7",
+            "title": "Transmission and Movement Protection",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity restricts the transmission, movement, and removal of information to authorized internal and external users and processes, and protects it during transmission, movement, or removal."
+              }
+            ]
+          },
+          {
+            "id": "CC6.8",
+            "title": "Malicious Software Prevention",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements controls to prevent or detect and act upon the introduction of unauthorized or malicious software to meet the entity's objectives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc7",
+        "title": "CC7",
+        "controls": [
+          {
+            "id": "CC7.1",
+            "title": "Vulnerability Detection",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "To meet its objectives, the entity uses detection and monitoring procedures to identify changes to configurations that result in the introduction of new vulnerabilities, and susceptibilities to newly discovered vulnerabilities."
+              }
+            ]
+          },
+          {
+            "id": "CC7.2",
+            "title": "Anomaly Monitoring",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity monitors system components and the operation of those components for anomalies that are indicative of malicious acts, natural disasters, and errors affecting the entity's ability to meet its objectives."
+              }
+            ]
+          },
+          {
+            "id": "CC7.3",
+            "title": "Security Event Evaluation",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity evaluates security events to determine whether they could or have resulted in a failure of the entity to meet its objectives and, if so, takes actions to prevent or address such failures."
+              }
+            ]
+          },
+          {
+            "id": "CC7.4",
+            "title": "Incident Response",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity responds to identified security incidents by executing a defined incident response program to understand, contain, remediate, and communicate security incidents."
+              }
+            ]
+          },
+          {
+            "id": "CC7.5",
+            "title": "Recovery from Incidents",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity identifies, develops, and implements activities to recover from identified security incidents."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc8",
+        "title": "CC8",
+        "controls": [
+          {
+            "id": "CC8.1",
+            "title": "Change Management Process",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity authorizes, designs, develops or acquires, configures, documents, tests, approves, and implements changes to infrastructure, data, software, and procedures to meet its objectives."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cc9",
+        "title": "CC9",
+        "controls": [
+          {
+            "id": "CC9.1",
+            "title": "Business Disruption Risk",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity identifies, selects, and develops risk mitigation activities for risks arising from potential business disruptions."
+              }
+            ]
+          },
+          {
+            "id": "CC9.2",
+            "title": "Vendor and Business Partner Risk",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity assesses and manages risks associated with vendors and business partners."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p1",
+        "title": "P1",
+        "controls": [
+          {
+            "id": "P1.1",
+            "title": "Privacy Notice",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity provides notice to data subjects about its privacy practices to meet the entity's objectives related to privacy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "P2",
+        "controls": [
+          {
+            "id": "P2.1",
+            "title": "Choice and Consent",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity communicates choices available regarding the collection, use, retention, disclosure, and disposal of personal information to the data subjects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "P3",
+        "controls": [
+          {
+            "id": "P3.1",
+            "title": "Personal Information Collection",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Personal information is collected consistent with the entity's objectives related to privacy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p4",
+        "title": "P4",
+        "controls": [
+          {
+            "id": "P4.1",
+            "title": "Personal Information Use",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity limits the use of personal information to the purposes identified in the entity's objectives related to privacy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p5",
+        "title": "P5",
+        "controls": [
+          {
+            "id": "P5.1",
+            "title": "Personal Information Retention",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity retains personal information consistent with the entity's objectives related to privacy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p6",
+        "title": "P6",
+        "controls": [
+          {
+            "id": "P6.1",
+            "title": "Personal Information Disclosure",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity discloses personal information to third parties with the explicit consent of data subjects, and such consent is obtained prior to disclosure."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p7",
+        "title": "P7",
+        "controls": [
+          {
+            "id": "P7.1",
+            "title": "Personal Information Quality",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity collects and maintains accurate, up-to-date, complete, and relevant personal information to meet the entity's objectives related to privacy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p8",
+        "title": "P8",
+        "controls": [
+          {
+            "id": "P8.1",
+            "title": "Privacy Complaints and Disputes",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements a process for receiving, addressing, resolving, and communicating the resolution of inquiries, complaints, and disputes from data subjects."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pi1",
+        "title": "PI1",
+        "controls": [
+          {
+            "id": "PI1.1",
+            "title": "Processing Integrity Policies",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity obtains or generates, uses, and communicates relevant, quality information regarding the objectives related to processing integrity."
+              }
+            ]
+          },
+          {
+            "id": "PI1.2",
+            "title": "System Inputs",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements policies and procedures over system inputs, including controls over completeness and accuracy, to result in products, services, and reporting to meet the entity's objectives."
+              }
+            ]
+          },
+          {
+            "id": "PI1.3",
+            "title": "System Processing",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements policies and procedures over system processing to result in products, services, and reporting to meet the entity's objectives."
+              }
+            ]
+          },
+          {
+            "id": "PI1.4",
+            "title": "System Outputs",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements policies and procedures to make available or deliver output completely, accurately, and timely in accordance with specifications to meet the entity's objectives."
+              }
+            ]
+          },
+          {
+            "id": "PI1.5",
+            "title": "Storage of Inputs and Outputs",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "The entity implements policies and procedures to store inputs, items in processing, and outputs completely, accurately, and timely in accordance with system specifications to meet the entity's objectives."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

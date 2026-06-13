@@ -1,0 +1,1528 @@
+{
+  "catalog": {
+    "uuid": "crosswalk-iso27001",
+    "metadata": {
+      "title": "ISO/IEC 27001",
+      "version": "2022",
+      "oscal-version": "1.1.2"
+    },
+    "groups": [
+      {
+        "id": "iso27001",
+        "title": "ISO/IEC 27001",
+        "controls": [
+          {
+            "id": "10.1",
+            "title": "10.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "10.2",
+            "title": "10.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(a)",
+            "title": "10.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(a)(1)",
+            "title": "10.2(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(a)(2)",
+            "title": "10.2(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(b)",
+            "title": "10.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(b)(1)",
+            "title": "10.2(b)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(b)(2)",
+            "title": "10.2(b)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(b)(3)",
+            "title": "10.2(b)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(c)",
+            "title": "10.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(d)",
+            "title": "10.2(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(e)",
+            "title": "10.2(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(f)",
+            "title": "10.2(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "10.2(g)",
+            "title": "10.2(g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and review instances of non-compliance with statutory, regulatory and/or contractual obligations to develop appropriate risk mitigation actions."
+              }
+            ]
+          },
+          {
+            "id": "4.1",
+            "title": "4.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "4.2",
+            "title": "4.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "4.2(a)",
+            "title": "4.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to identify and involve pertinent stakeholders of critical systems, applications and services to support the ongoing secure management of those assets."
+              }
+            ]
+          },
+          {
+            "id": "4.2(b)",
+            "title": "4.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "4.2(c)",
+            "title": "4.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "4.3",
+            "title": "4.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to determine cybersecurity and privacy control applicability by identifying, assigning and documenting the appropriate asset scope categorization for all systems, applications, servic"
+              }
+            ]
+          },
+          {
+            "id": "4.3(a)",
+            "title": "4.3(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and validate the scope of cybersecurity and privacy controls that are determined to meet statutory, regulatory and/or contractual compliance obligations."
+              }
+            ]
+          },
+          {
+            "id": "4.3(b)",
+            "title": "4.3(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to document and validate the scope of cybersecurity and privacy controls that are determined to meet statutory, regulatory and/or contractual compliance obligations."
+              }
+            ]
+          },
+          {
+            "id": "4.3(c)",
+            "title": "4.3(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to formally document a Customer Responsibility Matrix (CRM), delineating assigned responsibilities for controls between the Cloud Service Provider (CSP) and its customers."
+              }
+            ]
+          },
+          {
+            "id": "4.4",
+            "title": "4.4",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1",
+            "title": "5.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(a)",
+            "title": "5.1(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(b)",
+            "title": "5.1(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(c)",
+            "title": "5.1(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(d)",
+            "title": "5.1(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(e)",
+            "title": "5.1(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(f)",
+            "title": "5.1(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(g)",
+            "title": "5.1(g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.1(h)",
+            "title": "5.1(h)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "5.2",
+            "title": "5.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(a)",
+            "title": "5.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(b)",
+            "title": "5.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(c)",
+            "title": "5.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(d)",
+            "title": "5.2(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(e)",
+            "title": "5.2(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(f)",
+            "title": "5.2(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.2(g)",
+            "title": "5.2(g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "5.3",
+            "title": "5.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "5.3(a)",
+            "title": "5.3(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "5.3(b)",
+            "title": "5.3(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "6.1",
+            "title": "6.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1",
+            "title": "6.1.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1(a)",
+            "title": "6.1.1(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1(b)",
+            "title": "6.1.1(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1(c)",
+            "title": "6.1.1(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1(d)",
+            "title": "6.1.1(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1(e)(1)",
+            "title": "6.1.1(e)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.1(e)(2)",
+            "title": "6.1.1(e)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2",
+            "title": "6.1.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(a)",
+            "title": "6.1.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(a)(1)",
+            "title": "6.1.2(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(a)(2)",
+            "title": "6.1.2(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(b)",
+            "title": "6.1.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(c)",
+            "title": "6.1.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(c)(1)",
+            "title": "6.1.2(c)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(c)(2)",
+            "title": "6.1.2(c)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(d)",
+            "title": "6.1.2(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(d)(1)",
+            "title": "6.1.2(d)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(d)(2)",
+            "title": "6.1.2(d)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(d)(3)",
+            "title": "6.1.2(d)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(e)",
+            "title": "6.1.2(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(e)(1)",
+            "title": "6.1.2(e)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.2(e)(2)",
+            "title": "6.1.2(e)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "6.1.3",
+            "title": "6.1.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.1.3(a)",
+            "title": "6.1.3(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.1.3(b)",
+            "title": "6.1.3(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.1.3(c)",
+            "title": "6.1.3(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.1.3(d)",
+            "title": "6.1.3(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.1.3(e)",
+            "title": "6.1.3(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.1.3(f)",
+            "title": "6.1.3(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "6.2",
+            "title": "6.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(a)",
+            "title": "6.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(b)",
+            "title": "6.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(c)",
+            "title": "6.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(d)",
+            "title": "6.2(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(e)",
+            "title": "6.2(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(f)",
+            "title": "6.2(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(g)",
+            "title": "6.2(g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(h)",
+            "title": "6.2(h)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(i)",
+            "title": "6.2(i)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(j)",
+            "title": "6.2(j)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(k)",
+            "title": "6.2(k)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.2(l)",
+            "title": "6.2(l)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish control objectives as the basis for the selection, implementation and management of the organization\u2019s internal control system."
+              }
+            ]
+          },
+          {
+            "id": "6.3",
+            "title": "6.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of a change management program."
+              }
+            ]
+          },
+          {
+            "id": "7.1",
+            "title": "7.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to address all capital planning and investment requests, including the resources needed to implement the security & privacy programs and documents all exceptions to this requirement. "
+              }
+            ]
+          },
+          {
+            "id": "7.2",
+            "title": "7.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to ensure that all security-related positions are staffed by qualified individuals who have the necessary skill set. "
+              }
+            ]
+          },
+          {
+            "id": "7.2(a)",
+            "title": "7.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to manage personnel security risk by assigning a risk designation to all positions and establishing screening criteria for individuals filling those positions."
+              }
+            ]
+          },
+          {
+            "id": "7.2(b)",
+            "title": "7.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to ensure that all security-related positions are staffed by qualified individuals who have the necessary skill set. "
+              }
+            ]
+          },
+          {
+            "id": "7.2(c)",
+            "title": "7.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to ensure that all security-related positions are staffed by qualified individuals who have the necessary skill set. "
+              }
+            ]
+          },
+          {
+            "id": "7.2(d)",
+            "title": "7.2(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of personnel security controls."
+              }
+            ]
+          },
+          {
+            "id": "7.3",
+            "title": "7.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of personnel security controls."
+              }
+            ]
+          },
+          {
+            "id": "7.3(a)",
+            "title": "7.3(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of personnel security controls."
+              }
+            ]
+          },
+          {
+            "id": "7.3(b)",
+            "title": "7.3(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of personnel security controls."
+              }
+            ]
+          },
+          {
+            "id": "7.3(c)",
+            "title": "7.3(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of personnel security controls."
+              }
+            ]
+          },
+          {
+            "id": "7.4",
+            "title": "7.4",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "7.4(a)",
+            "title": "7.4(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "7.4(b)",
+            "title": "7.4(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "7.4(c)",
+            "title": "7.4(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "7.4(d)",
+            "title": "7.4(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "7.5",
+            "title": "7.5",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.1",
+            "title": "7.5.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.1(a)",
+            "title": "7.5.1(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.1(b)",
+            "title": "7.5.1(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.2",
+            "title": "7.5.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.2(a)",
+            "title": "7.5.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.2(b)",
+            "title": "7.5.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.2(c)",
+            "title": "7.5.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3",
+            "title": "7.5.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3(a)",
+            "title": "7.5.3(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3(b)",
+            "title": "7.5.3(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3(c)",
+            "title": "7.5.3(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3(d)",
+            "title": "7.5.3(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3(e)",
+            "title": "7.5.3(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "7.5.3(f)",
+            "title": "7.5.3(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to establish, maintain and disseminate cybersecurity and privacy policies, standards and procedures."
+              }
+            ]
+          },
+          {
+            "id": "8.1",
+            "title": "8.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of cybersecurity and privacy governance controls."
+              }
+            ]
+          },
+          {
+            "id": "8.2",
+            "title": "8.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the implementation of risk management controls."
+              }
+            ]
+          },
+          {
+            "id": "8.3",
+            "title": "8.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to remediate risks to an acceptable level. "
+              }
+            ]
+          },
+          {
+            "id": "9.1",
+            "title": "9.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.1(a)",
+            "title": "9.1(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.1(b)",
+            "title": "9.1(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.1(c)",
+            "title": "9.1(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.1(d)",
+            "title": "9.1(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.1(e)",
+            "title": "9.1(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.1(f)",
+            "title": "9.1(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to provide governance oversight reporting and recommendations to those entrusted to make executive decisions about matters considered material to the organization\u2019s cybersecurity and "
+              }
+            ]
+          },
+          {
+            "id": "9.2",
+            "title": "9.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "9.2.1",
+            "title": "9.2.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "9.2.1(a)(1)",
+            "title": "9.2.1(a)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement an internal audit function that is capable of providing senior organization management with insights into the appropriateness of the organization's technology and informa"
+              }
+            ]
+          },
+          {
+            "id": "9.2.1(a)(2)",
+            "title": "9.2.1(a)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement an internal audit function that is capable of providing senior organization management with insights into the appropriateness of the organization's technology and informa"
+              }
+            ]
+          },
+          {
+            "id": "9.2.1(b)",
+            "title": "9.2.1(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement an internal audit function that is capable of providing senior organization management with insights into the appropriateness of the organization's technology and informa"
+              }
+            ]
+          },
+          {
+            "id": "9.2.2",
+            "title": "9.2.2",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to facilitate the identification and implementation of relevant statutory, regulatory and contractual controls."
+              }
+            ]
+          },
+          {
+            "id": "9.2.2(a)",
+            "title": "9.2.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement an internal audit function that is capable of providing senior organization management with insights into the appropriateness of the organization's technology and informa"
+              }
+            ]
+          },
+          {
+            "id": "9.2.2(b)",
+            "title": "9.2.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement an internal audit function that is capable of providing senior organization management with insights into the appropriateness of the organization's technology and informa"
+              }
+            ]
+          },
+          {
+            "id": "9.2.2(c)",
+            "title": "9.2.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to implement an internal audit function that is capable of providing senior organization management with insights into the appropriateness of the organization's technology and informa"
+              }
+            ]
+          },
+          {
+            "id": "9.3",
+            "title": "9.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.1",
+            "title": "9.3.1",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(a)",
+            "title": "9.3.2(a)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(b)",
+            "title": "9.3.2(b)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(c)",
+            "title": "9.3.2(c)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(d)",
+            "title": "9.3.2(d)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(d)(1)",
+            "title": "9.3.2(d)(1)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(d)(2)",
+            "title": "9.3.2(d)(2)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(d)(3)",
+            "title": "9.3.2(d)(3)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(d)(4)",
+            "title": "9.3.2(d)(4)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(e)",
+            "title": "9.3.2(e)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(f)",
+            "title": "9.3.2(f)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.2(g)",
+            "title": "9.3.2(g)",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          },
+          {
+            "id": "9.3.3",
+            "title": "9.3.3",
+            "parts": [
+              {
+                "name": "statement",
+                "prose": "Mechanisms exist to coordinate cybersecurity, privacy and business alignment through a steering committee or advisory board, comprising of key cybersecurity, privacy and business executives, which mee"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
